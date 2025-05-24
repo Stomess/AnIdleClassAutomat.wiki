@@ -29,4 +29,4 @@
 13. policyAway :question:
 14. research
 15. windfallGuarantee
-> :question: i strongly believe, that this is somewhat broken; as it shows `locked == true` for things that are currently unavailable; whereas it states `locked == false` for available thingies
+> :question: i strongly believe, that this is somewhat broken; as it shows `locked == false` for things that are currently unavailable; whereas it states `locked == true` for available thingies..
