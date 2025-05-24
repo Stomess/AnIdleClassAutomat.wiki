@@ -1,3 +1,15 @@
+## game.activeAcquisitions
+> _is a function, that returns an array :exclamation: as of game version 0.8.2 there will always be just one available acquisition_
+
+`game.activeAcquisitions()[0].activeValBonus`
+> _is a function, that returns true or false | depending if fudging is currently active ( or not )_
+
+( i used that, to prove, that you can automate number-fudging; even while leaving the acquisition tab in-game. )
+
+`game.activeAcquisitions()[0].employeePercentageRemaining`
+> _is a function that returns a string; e.g._ `92.253257080980%`
+
+( i used that, to check for automation that won't work, if you leave the acquisition tab in-game. )
 ## game.locked
 > _is a function, that returns an object, of the schema_ `game-feature: true or false`
 
